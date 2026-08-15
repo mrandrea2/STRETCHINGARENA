@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b162c">
+<meta name="description" content="Protocollo di stretching finale Arena Volley Team Verona - stagione 2026/27. Creato da Andrea Bertelli.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AVT Stretching">
+<title>Arena Volley Team Verona · Protocollo stretching finale 2026/27</title>
+
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        navy: { 50:'#f0f4f9', 100:'#dbe4f0', 700:'#1b2f52', 800:'#11223f', 900:'#0b162c', 950:'#060d1b' },
+        gold: { 300:'#fde68a', 400:'#facc15', 500:'#eab308', 600:'#ca8a04' }
+      },
+      fontFamily: { outfit: ['Outfit','sans-serif'], sans: ['Plus Jakarta Sans','sans-serif'] }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+
+<body class="min-h-[100dvh] flex flex-col selection:bg-gold-500 selection:text-navy-950">
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-40 glass-panel border-b border-white/10 bg-navy-900/95">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+    <button type="button" data-tab="routine" class="tap flex items-center gap-3 min-w-0 text-left">
+      <div class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full bg-gradient-to-tr from-gold-500 to-gold-300 p-0.5 shadow-lg shadow-gold-500/20">
+        <div class="w-full h-full bg-navy-900 rounded-full flex items-center justify-center text-gold-400 text-lg sm:text-xl">
+          <i class="fa-solid fa-volleyball"></i>
+        </div>
+      </div>
+      <div class="min-w-0">
+        <div class="flex items-center gap-2">
+          <h1 class="font-outfit font-bold text-sm sm:text-xl text-white tracking-tight leading-tight truncate">
+            ARENA VOLLEY TEAM <span class="text-gold-400">VERONA</span>
+          </h1>
+          <span class="hidden sm:inline bg-gold-500/20 text-gold-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-gold-500/30">2026/27</span>
+        </div>
+        <p class="text-[11px] sm:text-xs text-gray-400 mt-0.5 truncate">
+          Protocollo stretching finale
+        </p>
+      </div>
+    </button>
+
+    <div class="flex items-center gap-2 shrink-0">
+      <button type="button" data-start="completa" class="no-print tap bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 text-navy-950 px-3 sm:px-4 h-11 rounded-xl font-outfit font-bold text-xs sm:text-sm shadow-lg shadow-gold-500/20 flex items-center gap-2">
+        <i class="fa-solid fa-play"></i><span class="hidden sm:inline">Inizia</span>
+      </button>
+      <button type="button" data-action="print" class="no-print tap hidden sm:flex bg-navy-800 hover:bg-navy-700 text-gray-300 hover:text-white w-11 h-11 rounded-xl border border-white/10 items-center justify-center" aria-label="Stampa il protocollo">
+        <i class="fa-solid fa-print"></i>
+      </button>
+    </div>
+  </div>
+
+  <nav class="hidden md:block border-t border-white/5 bg-navy-950/60 px-4" aria-label="Sezioni">
+    <div class="max-w-7xl mx-auto flex items-center gap-2 overflow-x-auto py-2 text-sm no-scrollbar" id="nav-desktop"></div>
+  </nav>
+</header>
+
+<!-- ============ MAIN ============ -->
+<main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-8 flex-1 w-full pb-28 md:pb-10">
+
+  <!-- ============================================================
+       1. PROTOCOLLO — la schermata di lavoro, prima di tutto
+       ============================================================ -->
+  <section id="sec-routine" class="tab-content">
+
+    <!-- 1a. Avvio -->
+    <div id="routine-start" class="max-w-3xl mx-auto space-y-4">
+
+      <div class="glass-panel p-5 sm:p-7 rounded-3xl space-y-5 text-center">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Defaticamento</p>
+          <h2 class="font-outfit font-extrabold text-2xl sm:text-3xl text-white mt-1">Protocollo di stretching finale</h2>
+          <p class="text-sm text-gray-300 mt-2 max-w-md mx-auto">
+            Appoggia il telefono a terra e segui la voce. Lo schermo resta acceso per tutta la seduta.
+          </p>
+        </div>
+
+        <button type="button" data-start="completa" class="tap w-full bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 text-navy-950 rounded-2xl px-5 py-5 shadow-xl shadow-gold-500/20 flex items-center justify-between gap-4">
+          <span class="flex items-center gap-3 text-left">
+            <span class="w-12 h-12 rounded-full bg-navy-950/15 flex items-center justify-center text-xl"><i class="fa-solid fa-play"></i></span>
+            <span>
+              <span class="block font-outfit font-extrabold text-lg leading-tight">Protocollo completo</span>
+              <span class="block text-xs font-semibold opacity-80">10 posizioni · fine allenamento</span>
+            </span>
+          </span>
+          <span class="font-outfit font-black text-xl tabular-nums" id="cta-time-completa">11'</span>
+        </button>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button type="button" data-start="corta" class="tap bg-navy-800 hover:bg-navy-700 border border-amber-500/30 rounded-2xl px-4 py-4 flex items-center justify-between gap-3 text-left">
+            <span class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-full bg-amber-500/15 text-amber-400 flex items-center justify-center"><i class="fa-solid fa-bolt"></i></span>
+              <span>
+                <span class="block font-outfit font-bold text-sm text-white leading-tight">Versione fine gara</span>
+                <span class="block text-xs text-gray-400">6 posizioni di scarico</span>
+              </span>
+            </span>
+            <span class="font-outfit font-bold text-gold-400 tabular-nums" id="cta-time-corta">7'</span>
+          </button>
+
+          <button type="button" data-tab="exercises" class="tap bg-navy-800 hover:bg-navy-700 border border-white/10 rounded-2xl px-4 py-4 flex items-center gap-3 text-left">
+            <span class="w-10 h-10 rounded-full bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0"><i class="fa-solid fa-hand-pointer"></i></span>
+            <span>
+              <span class="block font-outfit font-bold text-sm text-white leading-tight">Scegli una posizione</span>
+              <span class="block text-xs text-gray-400">Lavoro mirato su un distretto</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2 pt-1">
+          <div class="bg-navy-900/70 border border-white/5 rounded-xl p-2.5">
+            <p class="font-outfit font-bold text-gold-400 text-sm">30-45"</p>
+            <p class="text-[11px] text-gray-400 leading-tight mt-0.5">per tenuta, +1 sul lato rigido</p>
+          </div>
+          <div class="bg-navy-900/70 border border-white/5 rounded-xl p-2.5">
+            <p class="font-outfit font-bold text-emerald-400 text-sm">Tensione</p>
+            <p class="text-[11px] text-gray-400 leading-tight mt-0.5">mai dolore, mai formicolii</p>
+          </div>
+          <div class="bg-navy-900/70 border border-white/5 rounded-xl p-2.5">
+            <p class="font-outfit font-bold text-rose-400 text-sm">0 molleggi</p>
+            <p class="text-[11px] text-gray-400 leading-tight mt-0.5">ferma, espirazione lunga</p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center gap-2 pt-1">
+          <button type="button" data-action="sound" id="btn-sound-start" class="tap px-3 h-10 rounded-xl bg-navy-900 border border-white/10 text-xs font-semibold text-gold-400 flex items-center gap-2">
+            <i class="fa-solid fa-volume-high"></i><span>Segnali audio</span>
+          </button>
+          <button type="button" data-action="voice" id="btn-voice-start" class="tap px-3 h-10 rounded-xl bg-navy-900 border border-white/10 text-xs font-semibold text-gray-400 flex items-center gap-2">
+            <i class="fa-solid fa-comment-dots"></i><span>Guida vocale</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="glass-panel p-4 sm:p-5 rounded-3xl space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="font-outfit font-bold text-sm text-white">Le tappe della seduta</h3>
+          <span class="text-[11px] text-gray-400">tocca per partire da lì</span>
+        </div>
+        <ol id="routine-steps" class="space-y-2"></ol>
+      </div>
+    </div>
+
+    <!-- 1b. Esecuzione -->
+    <div id="routine-player" class="hidden glass-panel p-4 sm:p-6 rounded-3xl max-w-4xl mx-auto text-center space-y-5">
+      <div class="flex items-center justify-between gap-3">
+        <button type="button" data-action="close-player" class="tap flex items-center gap-2 text-xs font-semibold text-gray-400 hover:text-white h-10 px-2 rounded-lg">
+          <i class="fa-solid fa-chevron-left"></i><span>Esci</span>
+        </button>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-800 border border-gold-500/30 text-gold-300 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-gold-400"></span><span id="timer-status-text">Posizione 1</span>
+        </div>
+        <div class="text-xs text-gray-400 tabular-nums" id="timer-remaining-total">—</div>
+      </div>
+
+      <div class="h-1.5 w-full rounded-full bg-navy-800 overflow-hidden">
+        <div id="session-progress" class="h-full bg-gradient-to-r from-gold-500 to-gold-300 transition-all duration-500" style="width:0%"></div>
+      </div>
+
+      <div class="space-y-1">
+        <h2 id="routine-title" class="font-outfit font-extrabold text-xl sm:text-3xl text-white"></h2>
+        <p id="routine-muscles" class="text-gold-400 font-medium text-xs sm:text-sm"></p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 items-center">
+        <div class="glass-card p-4 rounded-2xl flex flex-col items-center justify-center order-2 md:order-1">
+          <div id="routine-svg" class="w-full h-36 sm:h-48 flex items-center justify-center"></div>
+          <div id="routine-side-badge" class="mt-2 text-xs font-bold px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 border border-gold-500/30"></div>
+        </div>
+
+        <div class="flex flex-col items-center gap-4 order-1 md:order-2">
+          <div class="relative w-44 h-44 sm:w-48 sm:h-48">
+            <svg viewBox="0 0 192 192" class="w-full h-full -rotate-90" aria-hidden="true">
+              <circle cx="96" cy="96" r="86" stroke="currentColor" stroke-width="12" class="text-navy-800" fill="none"/>
+              <circle id="timer-ring" cx="96" cy="96" r="86" stroke="currentColor" stroke-width="12" class="text-gold-400" fill="none"
+                      stroke-linecap="round" stroke-dasharray="540.35" stroke-dashoffset="0" style="transition:stroke-dashoffset .35s linear"/>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="timer-seconds" class="font-outfit font-black text-5xl sm:text-6xl text-white tabular-nums" aria-live="polite">30</span>
+              <span id="timer-phase-label" class="text-xs text-gray-400 font-semibold uppercase tracking-wider mt-1">Tenuta</span>
+            </div>
+          </div>
+          <p id="routine-instruction" class="text-sm text-gray-300 bg-navy-900/80 p-3 rounded-xl border border-white/5 max-w-sm"></p>
+        </div>
+      </div>
+
+      <div class="space-y-2 pt-4 border-t border-white/10">
+        <div class="flex items-center gap-2">
+          <button type="button" data-action="prev" class="tap w-14 h-14 shrink-0 bg-navy-800 hover:bg-navy-700 text-gray-200 rounded-xl flex items-center justify-center" aria-label="Tenuta precedente">
+            <i class="fa-solid fa-backward"></i>
+          </button>
+          <button type="button" data-action="toggle" id="btn-toggle" class="tap flex-1 h-14 bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 text-navy-950 rounded-xl font-outfit font-bold text-base shadow-lg shadow-gold-500/20 flex items-center justify-center gap-2">
+            <i id="icon-toggle" class="fa-solid fa-play"></i><span id="label-toggle">Avvia</span>
+          </button>
+          <button type="button" data-action="next" class="tap w-14 h-14 shrink-0 bg-navy-800 hover:bg-navy-700 text-gray-200 rounded-xl flex items-center justify-center" aria-label="Tenuta successiva">
+            <i class="fa-solid fa-forward"></i>
+          </button>
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" data-action="repeat" class="tap h-11 bg-navy-900 hover:bg-navy-800 border border-gold-500/25 text-gold-300 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-plus"></i><span>Lato rigido</span>
+          </button>
+          <button type="button" data-action="reset" class="tap h-11 bg-navy-900 hover:bg-navy-800 border border-white/10 text-gray-400 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-rotate-left"></i><span>Ricomincia</span>
+          </button>
+          <button type="button" data-action="voice" id="btn-voice" class="tap h-11 bg-navy-900 hover:bg-navy-800 border border-white/10 text-gray-400 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-comment-dots"></i><span>Voce</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-navy-900/60 p-3 rounded-2xl border border-white/5 flex items-center justify-between gap-3 text-xs text-left">
+        <span class="text-gray-400 shrink-0">Prossima:</span>
+        <span id="routine-next" class="font-bold text-gold-300 text-right"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. LE 10 POSIZIONI
+       ============================================================ -->
+  <section id="sec-exercises" class="tab-content hidden space-y-5">
+    <div class="glass-panel p-3 sm:p-4 rounded-2xl flex flex-col sm:flex-row sm:items-center gap-3">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-filter text-gold-400 text-sm"></i>
+        <span class="text-xs font-bold text-gray-300 uppercase tracking-wider">Filtra per zona</span>
+      </div>
+      <div class="flex gap-2 overflow-x-auto no-scrollbar sm:ml-auto -mx-3 px-3 sm:mx-0 sm:px-0" id="filter-bar"></div>
+    </div>
+    <div id="exercises-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+  </section>
+
+  <!-- ============================================================
+       3. COACH AI
+       ============================================================ -->
+  <section id="sec-ai" class="tab-content hidden">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <div class="lg:col-span-7 glass-panel p-4 sm:p-6 rounded-3xl flex flex-col h-[70dvh] lg:h-[650px] order-1">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3 gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 shrink-0 rounded-xl bg-navy-800 border border-gold-500/40 flex items-center justify-center text-gold-400 text-lg"><i class="fa-solid fa-user-doctor"></i></div>
+            <div class="min-w-0">
+              <h2 class="font-outfit font-bold text-sm sm:text-base text-white flex items-center gap-2">Coach assistant
+                <span class="text-[10px] bg-gold-500/20 text-gold-300 font-semibold px-2 py-0.5 rounded-full border border-gold-500/30">Claude</span>
+              </h2>
+              <p class="text-xs text-gray-400 truncate">Recupero, spalla, prevenzione, carichi</p>
+            </div>
+          </div>
+          <button type="button" id="btn-clear-chat" class="tap text-xs text-gray-400 hover:text-white w-10 h-10 rounded-lg bg-navy-900 border border-white/5 flex items-center justify-center" aria-label="Azzera la conversazione"><i class="fa-solid fa-trash-can"></i></button>
+        </div>
+
+        <div id="chat-messages" class="flex-1 overflow-y-auto space-y-3 pr-1 my-3 no-scrollbar"></div>
+        <div class="flex gap-2 overflow-x-auto no-scrollbar pt-2 border-t border-white/5" id="chat-chips"></div>
+
+        <form id="chat-form" class="flex items-center gap-2 pt-3">
+          <input id="chat-input" type="text" maxlength="600" autocomplete="off" placeholder="Fai una domanda al coach…" class="flex-1 bg-navy-900 border border-white/10 rounded-xl px-3.5 h-12 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-500">
+          <button type="submit" id="btn-send" class="tap bg-gold-500 hover:bg-gold-400 text-navy-950 w-12 h-12 rounded-xl font-bold flex items-center justify-center" aria-label="Invia"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+        <p class="text-[11px] text-gray-500 pt-2">Il coach assistant è di supporto informativo e non sostituisce la valutazione dello staff medico.</p>
+      </div>
+
+      <div class="lg:col-span-5 glass-panel p-4 sm:p-6 rounded-3xl space-y-5 order-2">
+        <div class="flex items-center gap-3 border-b border-white/10 pb-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-gold-500 to-gold-300 text-navy-950 flex items-center justify-center text-lg"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div>
+            <h2 class="font-outfit font-bold text-base sm:text-lg text-white">Generatore di routine</h2>
+            <p class="text-xs text-gray-400">Una seduta su misura per ruolo e affaticamento</p>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label for="ai-role" class="block text-xs font-bold text-gray-300 mb-1">Ruolo in campo</label>
+            <select id="ai-role" class="w-full bg-navy-900 border border-white/10 rounded-xl px-3 h-12 text-sm text-white focus:outline-none focus:border-gold-500">
+              <option>Schiacciatrice / banda</option>
+              <option>Centrale</option>
+              <option>Opposto</option>
+              <option>Palleggiatrice</option>
+              <option>Libero</option>
+            </select>
+          </div>
+          <div>
+            <label for="ai-fatigue" class="block text-xs font-bold text-gray-300 mb-1">Zona affaticata o note</label>
+            <input id="ai-fatigue" type="text" maxlength="200" placeholder="es. spalle affaticate post-battuta, lombari rigidi" class="w-full bg-navy-900 border border-white/10 rounded-xl px-3 h-12 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-500">
+          </div>
+          <div>
+            <span class="block text-xs font-bold text-gray-300 mb-1">Tempo a disposizione</span>
+            <div class="grid grid-cols-3 gap-2" id="ai-time-bar"></div>
+          </div>
+          <div>
+            <label for="ai-context" class="block text-xs font-bold text-gray-300 mb-1">Contesto della seduta</label>
+            <select id="ai-context" class="w-full bg-navy-900 border border-white/10 rounded-xl px-3 h-12 text-sm text-white focus:outline-none focus:border-gold-500">
+              <option>Fine allenamento intenso</option>
+              <option>Post-partita 5 set</option>
+              <option>Giorno di riposo o a casa</option>
+            </select>
+          </div>
+          <button type="button" id="btn-generate" class="tap w-full bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 text-navy-950 font-outfit font-extrabold text-sm h-12 rounded-xl shadow-lg shadow-gold-500/20 flex items-center justify-center gap-2">
+            <i class="fa-solid fa-wand-magic-sparkles"></i><span>Crea la scheda</span>
+          </button>
+        </div>
+
+        <div id="ai-routine-result" class="hidden pt-4 border-t border-white/10"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. SEMAFORO SICUREZZA
+       ============================================================ -->
+  <section id="sec-safety" class="tab-content hidden">
+    <div class="glass-panel p-4 sm:p-6 rounded-3xl space-y-5">
+      <div>
+        <h2 class="font-outfit font-bold text-xl sm:text-2xl text-white flex items-center gap-2"><i class="fa-solid fa-traffic-light text-gold-400"></i>Semaforo attivo della sicurezza</h2>
+        <p class="text-xs text-gray-400 mt-1">Distinguere l'allungamento efficace dai segnali di allarme nervosi o articolari.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="glass-card p-5 rounded-2xl border-t-4 border-t-emerald-500 space-y-3 text-center">
+          <div class="w-14 h-14 rounded-full bg-emerald-500/20 text-emerald-400 mx-auto flex items-center justify-center text-2xl"><i class="fa-solid fa-circle-check"></i></div>
+          <h3 class="font-outfit font-bold text-lg text-emerald-400">Verde: tensione graduale</h3>
+          <p class="text-sm text-gray-300 leading-relaxed">Sensazione di <strong>tensione muscolare diffusa e tollerabile</strong>. Il muscolo tira ma la respirazione resta fluida e l'espirazione profonda.</p>
+          <div class="bg-emerald-500/10 text-emerald-300 text-xs p-2.5 rounded-xl font-semibold">Mantieni la posizione per 30-45"</div>
+        </div>
+        <div class="glass-card p-5 rounded-2xl border-t-4 border-t-amber-500 space-y-3 text-center">
+          <div class="w-14 h-14 rounded-full bg-amber-500/20 text-amber-400 mx-auto flex items-center justify-center text-2xl"><i class="fa-solid fa-triangle-exclamation"></i></div>
+          <h3 class="font-outfit font-bold text-lg text-amber-400">Giallo: compensazione</h3>
+          <p class="text-sm text-gray-300 leading-relaxed">Tensione eccessiva che porta a <strong>trattenere il respiro, incurvare la schiena</strong> o perdere l'allineamento di bacino e ginocchia.</p>
+          <div class="bg-amber-500/10 text-amber-300 text-xs p-2.5 rounded-xl font-semibold">Riduci l'ampiezza dell'allungo</div>
+        </div>
+        <div class="glass-card p-5 rounded-2xl border-t-4 border-t-rose-500 space-y-3 text-center">
+          <div class="w-14 h-14 rounded-full bg-rose-500/20 text-rose-400 mx-auto flex items-center justify-center text-2xl"><i class="fa-solid fa-ban"></i></div>
+          <h3 class="font-outfit font-bold text-lg text-rose-400">Rosso: dolore o formicolio</h3>
+          <p class="text-sm text-gray-300 leading-relaxed"><strong>Dolore acuto o pungente, formicolii, scosse o irradiazione</strong> lungo la gamba o il braccio. Non sono rigidità muscolare.</p>
+          <div class="bg-rose-500/10 text-rose-300 text-xs p-2.5 rounded-xl font-semibold">Smetti subito e segnala allo staff</div>
+        </div>
+      </div>
+
+      <div class="bg-navy-900/80 p-4 sm:p-5 rounded-2xl border border-white/10 space-y-4">
+        <h3 class="font-outfit font-bold text-sm text-gold-400 uppercase tracking-wider flex items-center gap-2"><i class="fa-solid fa-vial"></i>Test di autovalutazione</h3>
+        <p class="text-xs text-gray-300">Seleziona cosa stai avvertendo durante l'allungamento:</p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <button type="button" data-semaforo="green" class="tap p-3 rounded-xl bg-navy-800 hover:bg-emerald-950/40 border border-emerald-500/30 text-left">
+            <span class="text-sm font-bold text-emerald-400 block">"Sento la coscia che tira dolcemente"</span>
+            <span class="text-xs text-gray-400">Tensione muscolare fisiologica</span>
+          </button>
+          <button type="button" data-semaforo="yellow" class="tap p-3 rounded-xl bg-navy-800 hover:bg-amber-950/40 border border-amber-500/30 text-left">
+            <span class="text-sm font-bold text-amber-400 block">"Incurvo la schiena per arrivare ai piedi"</span>
+            <span class="text-xs text-gray-400">Perdita di posizione, compensazione</span>
+          </button>
+          <button type="button" data-semaforo="red" class="tap p-3 rounded-xl bg-navy-800 hover:bg-rose-950/40 border border-rose-500/30 text-left">
+            <span class="text-sm font-bold text-rose-400 block">"Sento una scossa dietro la gamba"</span>
+            <span class="text-xs text-gray-400">Irritazione nervosa o connettiva</span>
+          </button>
+        </div>
+        <div id="semaforo-feedback" class="hidden p-3 rounded-xl text-sm font-medium" role="status"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. QUANDO SÌ, QUANDO NO
+       ============================================================ -->
+  <section id="sec-when" class="tab-content hidden">
+    <div class="glass-panel p-4 sm:p-6 rounded-3xl space-y-5">
+      <div>
+        <h2 class="font-outfit font-bold text-xl sm:text-2xl text-white">Quando fare lo stretching statico e quando no</h2>
+        <p class="text-xs text-gray-400 mt-1">Guida pratica per atlete e staff tecnico, per non perdere forza ed esplosività.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="glass-card p-5 rounded-2xl border-l-4 border-l-rose-500 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-outfit font-bold text-base sm:text-lg text-white flex items-center gap-2"><i class="fa-solid fa-circle-xmark text-rose-500"></i>Prima dell'allenamento</h3>
+            <span class="bg-rose-500/20 text-rose-300 font-extrabold text-xs px-3 py-1 rounded-full border border-rose-500/30 shrink-0">NO</span>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">Tenute statiche lunghe prima della prestazione <strong>riducono la forza massima, l'altezza del salto verticale e la velocità di reazione</strong>.</p>
+          <div class="bg-navy-900/80 p-3 rounded-xl text-xs text-gray-400 border border-white/5"><strong class="text-rose-400">Cosa fare prima:</strong> lavorare esclusivamente in <em>dinamica</em> (mobilità attiva, attivazione neuromuscolare, andature).</div>
+        </div>
+        <div class="glass-card p-5 rounded-2xl border-l-4 border-l-emerald-500 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-outfit font-bold text-base sm:text-lg text-white flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-500"></i>Fine allenamento</h3>
+            <span class="bg-emerald-500/20 text-emerald-300 font-extrabold text-xs px-3 py-1 rounded-full border border-emerald-500/30 shrink-0">PROTOCOLLO COMPLETO</span>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">È il momento ideale in cui serve <strong>allungare la muscolatura sollecitata</strong> durante la seduta e riportare il tono neuromuscolare a livelli di riposo.</p>
+          <div class="bg-navy-900/80 p-3 rounded-xl text-xs text-gray-400 border border-white/5"><strong class="text-emerald-400">Cosa fare:</strong> eseguire le 10 posizioni complete con tenute da 30-45 secondi, +1 sul lato rigido.</div>
+        </div>
+        <div class="glass-card p-5 rounded-2xl border-l-4 border-l-amber-500 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-outfit font-bold text-base sm:text-lg text-white flex items-center gap-2"><i class="fa-solid fa-bolt text-amber-500"></i>Fine gara</h3>
+            <span class="bg-amber-500/20 text-amber-300 font-extrabold text-xs px-3 py-1 rounded-full border border-amber-500/30 shrink-0">VERSIONE CORTA</span>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">La priorità assoluta post-gara è il <strong>recupero sistemico e la reidratazione</strong>. Evitare tenute forzate su muscoli molto affaticati o micro-traumatizzati.</p>
+          <div class="bg-navy-900/80 p-3 rounded-xl text-xs text-gray-400 border border-white/5"><strong class="text-amber-400">Cosa fare:</strong> selezionare 5-6 posizioni chiave di scarico leggero, senza forzare.</div>
+        </div>
+        <div class="glass-card p-5 rounded-2xl border-l-4 border-l-sky-500 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-outfit font-bold text-base sm:text-lg text-white flex items-center gap-2"><i class="fa-solid fa-house-user text-sky-400"></i>Giorno di riposo o a casa</h3>
+            <span class="bg-sky-500/20 text-sky-300 font-extrabold text-xs px-3 py-1 rounded-full border border-sky-500/30 shrink-0">ANCHE 2 VOLTE</span>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">Contesto ottimale per insistere in modo mirato sui <strong>distretti muscolari più accorciati</strong> o soggetti a rigidità croniche.</p>
+          <div class="bg-navy-900/80 p-3 rounded-xl text-xs text-gray-400 border border-white/5"><strong class="text-sky-400">Cosa fare:</strong> eseguire la routine anche 2 volte al giorno, concentrandosi sul guadagno di ROM articolare.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. SCIENZA
+       ============================================================ -->
+  <section id="sec-science" class="tab-content hidden">
+    <div class="glass-panel p-4 sm:p-6 rounded-3xl space-y-5">
+      <div>
+        <h2 class="font-outfit font-bold text-xl sm:text-2xl text-white flex items-center gap-2"><i class="fa-solid fa-microscope text-gold-400"></i>Cosa dice la letteratura</h2>
+        <p class="text-xs text-gray-400 mt-1">Sintesi dei principi scientifici applicati alla pallavolo agonistica.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="glass-card p-5 rounded-2xl space-y-3">
+          <div class="flex items-center gap-3 text-gold-400 font-bold text-sm">
+            <div class="w-8 h-8 rounded-lg bg-gold-500/20 flex items-center justify-center"><i class="fa-solid fa-gauge-high"></i></div>
+            <h3>Effetto su forza e salto</h3>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">Lo stretching statico prolungato <strong>oltre i 60 secondi per muscolo</strong> riduce temporaneamente forza esplosiva, altezza di salto e velocità. Tenute <strong>sotto i 60 secondi</strong> inserite in un riscaldamento completo hanno effetti negativi trascurabili. Per questo il lavoro statico lungo resta a fine seduta.</p>
+          <p class="text-xs text-gold-300/80">Rif. 1, 2, 3, 4</p>
+        </div>
+        <div class="glass-card p-5 rounded-2xl space-y-3">
+          <div class="flex items-center gap-3 text-cyan-400 font-bold text-sm">
+            <div class="w-8 h-8 rounded-lg bg-cyan-500/20 flex items-center justify-center"><i class="fa-solid fa-arrows-up-down-left-right"></i></div>
+            <h3>Adattamento cronico del ROM</h3>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">Programmi di allungamento <strong>ripetuti con costanza nel tempo</strong> aumentano in modo consistente l'escursione articolare. Il guadagno di mobilità è un <strong>adattamento cronico</strong>, non l'effetto passeggero di una singola seduta.</p>
+          <p class="text-xs text-gold-300/80">Rif. 5, 6, 7</p>
+        </div>
+        <div class="glass-card p-5 rounded-2xl space-y-3">
+          <div class="flex items-center gap-3 text-purple-400 font-bold text-sm">
+            <div class="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Il falso mito dei DOMS</h3>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">Lo stretching prima o dopo l'esercizio <strong>non produce riduzioni clinicamente rilevanti dei dolori muscolari a insorgenza ritardata</strong>. Si esegue per il range articolare, per riequilibrare le catene e come <strong>rituale di defaticamento</strong>.</p>
+          <p class="text-xs text-gold-300/80">Rif. 8, 9</p>
+        </div>
+        <div class="glass-card p-5 rounded-2xl space-y-3 border-l-2 border-l-gold-500">
+          <div class="flex items-center gap-3 text-amber-400 font-bold text-sm">
+            <div class="w-8 h-8 rounded-lg bg-amber-500/20 flex items-center justify-center"><i class="fa-solid fa-volleyball"></i></div>
+            <h3>Specificità nella pallavolo</h3>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">Nel volley la <strong>catena anteriore (pettorali, flessori d'anca)</strong> tende ad accorciarsi per i continui gesti d'attacco, battuta e posizioni di difesa. La muscolatura posteriore resta spesso debole e stressata: l'allungamento del pettorale va sempre accompagnato dal <strong>rinforzo attivo di scapole e cuffia dei rotatori</strong>.</p>
+          <p class="text-xs text-gold-300/80">Rif. 7, 10</p>
+        </div>
+      </div>
+      <div class="p-4 rounded-2xl bg-navy-950 border border-white/5 flex items-center justify-between gap-3 flex-wrap">
+        <p class="text-xs text-gray-400">Le fonti complete, con anno e rivista, sono nella sezione dedicata.</p>
+        <button type="button" data-tab="biblio" class="tap text-xs font-bold text-gold-400 border border-gold-500/30 px-3 h-10 rounded-xl bg-gold-500/10">Apri la bibliografia</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. BIBLIOGRAFIA
+       ============================================================ -->
+  <section id="sec-biblio" class="tab-content hidden">
+    <div class="glass-panel p-4 sm:p-6 rounded-3xl space-y-5">
+      <div>
+        <h2 class="font-outfit font-bold text-xl sm:text-2xl text-white flex items-center gap-2"><i class="fa-solid fa-book-bookmark text-gold-400"></i>Bibliografia</h2>
+        <p class="text-xs text-gray-400 mt-1">Riferimenti che sostengono le scelte metodologiche del protocollo. Tocca una voce per aprire la fonte.</p>
+      </div>
+      <div class="flex gap-2 overflow-x-auto no-scrollbar -mx-1 px-1" id="biblio-filter"></div>
+      <ol id="biblio-list" class="space-y-3"></ol>
+      <p class="text-xs text-gray-500 border-t border-white/5 pt-3">
+        Nota per lo staff: prima della diffusione ufficiale conviene ricontrollare i DOI sui portali degli editori, perché i link possono cambiare.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. PANORAMICA
+       ============================================================ -->
+  <section id="sec-dashboard" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="glass-card p-4 rounded-2xl">
+        <div class="text-gold-400 font-outfit text-2xl sm:text-3xl font-extrabold">10 <span class="text-xs font-medium text-gray-400">posizioni</span></div>
+        <div class="text-sm font-semibold text-gray-100 mt-1">Allungamento statico</div>
+        <div class="text-xs text-gray-400 mt-0.5">Protocollo completo post-allenamento</div>
+      </div>
+      <div class="glass-card p-4 rounded-2xl">
+        <div class="text-sky-400 font-outfit text-2xl sm:text-3xl font-extrabold" id="stat-total-time">~11 <span class="text-xs font-medium text-gray-400">minuti</span></div>
+        <div class="text-sm font-semibold text-gray-100 mt-1">Durata totale</div>
+        <div class="text-xs text-gray-400 mt-0.5">Comprese le pause di cambio</div>
+      </div>
+      <div class="glass-card p-4 rounded-2xl">
+        <div class="text-emerald-400 font-outfit text-2xl sm:text-3xl font-extrabold">30-45"</div>
+        <div class="text-sm font-semibold text-gray-100 mt-1">Tempo di tenuta</div>
+        <div class="text-xs text-gray-400 mt-0.5">+1 tenuta sul lato più rigido</div>
+      </div>
+      <div class="glass-card p-4 rounded-2xl">
+        <div class="text-rose-400 font-outfit text-2xl sm:text-3xl font-extrabold">0 <span class="text-xs font-medium text-gray-400">molleggi</span></div>
+        <div class="text-sm font-semibold text-gray-100 mt-1">Tensione, mai dolore</div>
+        <div class="text-xs text-gray-400 mt-0.5">Espirazione lunga e corpo fermo</div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+      <div class="glass-panel p-4 sm:p-6 rounded-2xl space-y-5 lg:col-span-2">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3 gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center"><i class="fa-solid fa-list-check"></i></div>
+            <h2 class="font-outfit font-bold text-base sm:text-lg text-white">Come si esegue il protocollo</h2>
+          </div>
+          <span class="hidden sm:inline text-xs bg-navy-800 text-gold-300 font-semibold px-2.5 py-1 rounded-full border border-gold-500/20">Stagione 2026/27</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="bg-navy-900/60 p-4 rounded-xl border border-white/5 space-y-2">
+            <div class="flex items-center gap-2 text-gold-400 font-semibold text-sm"><i class="fa-solid fa-clock text-xs"></i><span>Tempo e asimmetrie</span></div>
+            <p class="text-sm text-gray-300 leading-relaxed">Una tenuta di <strong>30-45 secondi</strong> per posizione. Sul <strong>lato rigido</strong> si aggiunge sempre una <strong>seconda tenuta</strong> per riequilibrare i lati.</p>
+          </div>
+          <div class="bg-navy-900/60 p-4 rounded-xl border border-white/5 space-y-2">
+            <div class="flex items-center gap-2 text-amber-400 font-semibold text-sm"><i class="fa-solid fa-triangle-exclamation text-xs"></i><span>Intensità senza molleggi</span></div>
+            <p class="text-sm text-gray-300 leading-relaxed">Si arriva fino a sentire <strong>tensione, mai dolore</strong>. Resta perfettamente ferma: <strong>niente molleggi</strong> o scatti balistici.</p>
+          </div>
+          <div class="bg-navy-900/60 p-4 rounded-xl border border-white/5 space-y-2">
+            <div class="flex items-center gap-2 text-cyan-400 font-semibold text-sm"><i class="fa-solid fa-wind text-xs"></i><span>Respirazione e ritmo</span></div>
+            <p class="text-sm text-gray-300 leading-relaxed">Respira costantemente. Concentrati su un'<strong>espirazione lunga e profonda</strong> a ogni tenuta per favorire il rilassamento neuromuscolare.</p>
+          </div>
+          <div class="bg-navy-900/60 p-4 rounded-xl border border-white/5 space-y-2">
+            <div class="flex items-center gap-2 text-emerald-400 font-semibold text-sm"><i class="fa-solid fa-shield-halved text-xs"></i><span>Semaforo attivo</span></div>
+            <p class="text-sm text-gray-300 leading-relaxed">Un allungo può tirare, <strong>non deve mai pungere</strong>. In caso di dolore acuto o formicolii, fermati e segnala allo staff.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-panel p-4 sm:p-6 rounded-2xl space-y-4">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center"><i class="fa-solid fa-calendar-day"></i></div>
+            <h2 class="font-outfit font-bold text-base text-white">Quando si fa?</h2>
+          </div>
+          <button type="button" data-tab="when" class="text-xs text-gold-400 hover:underline tap px-1">Vedi tutto →</button>
+        </div>
+        <div class="space-y-3">
+          <div class="p-3 rounded-xl bg-rose-500/10 border border-rose-500/20 flex items-start gap-3">
+            <span class="text-rose-300 font-bold text-xs bg-rose-500/20 px-2 py-0.5 rounded shrink-0">NO</span>
+            <div><p class="text-sm font-bold text-rose-200">Prima dell'allenamento</p><p class="text-xs text-gray-300">Riduce forza, salto e velocità. Prima si lavora in dinamica.</p></div>
+          </div>
+          <div class="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-start gap-3">
+            <span class="text-emerald-300 font-bold text-xs bg-emerald-500/20 px-2 py-0.5 rounded shrink-0">SÌ</span>
+            <div><p class="text-sm font-bold text-emerald-200">Fine allenamento</p><p class="text-xs text-gray-300">Protocollo completo, 10 posizioni, 30-45" per lato.</p></div>
+          </div>
+          <div class="p-3 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-start gap-3">
+            <span class="text-amber-300 font-bold text-xs bg-amber-500/20 px-2 py-0.5 rounded shrink-0">CORTA</span>
+            <div><p class="text-sm font-bold text-amber-200">Fine gara</p><p class="text-xs text-gray-300">Versione corta 5-6 posizioni. Priorità a idratazione e recupero.</p></div>
+          </div>
+          <div class="p-3 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-start gap-3">
+            <span class="text-sky-300 font-bold text-xs bg-sky-500/20 px-2 py-0.5 rounded shrink-0">SÌ</span>
+            <div><p class="text-sm font-bold text-sky-200">Giorno di riposo o a casa</p><p class="text-xs text-gray-300">Anche 2 volte al giorno sui muscoli più accorciati.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h2 class="font-outfit font-bold text-lg sm:text-xl text-white">Le 10 posizioni del protocollo</h2>
+          <p class="text-xs text-gray-400">Tocca una scheda per avviare il timer di quella posizione.</p>
+        </div>
+        <button type="button" data-tab="exercises" class="text-xs text-gold-400 font-semibold flex items-center gap-1 tap self-start">Schede dettagliate <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3" id="dashboard-grid"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="border-t border-white/10 bg-navy-950 py-5 text-xs text-gray-400 no-print">
+  <div class="max-w-7xl mx-auto px-4 text-center sm:flex sm:justify-between sm:items-center gap-3">
+    <div><span class="font-bold text-white">ARENA VOLLEY TEAM VERONA</span> · stagione 2026/27 · creato da <span class="text-gold-400">Andrea Bertelli</span></div>
+    <a href="https://arenavolleyteam.it" target="_blank" rel="noopener" class="hover:text-gold-400 inline-flex items-center gap-1 mt-2 sm:mt-0"><i class="fa-solid fa-globe"></i> arenavolleyteam.it</a>
+  </div>
+</footer>
+
+<!-- ============ NAV MOBILE ============ -->
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-navy-950/95 backdrop-blur border-t border-white/10 no-print" style="padding-bottom:env(safe-area-inset-bottom)" aria-label="Sezioni">
+  <div class="grid grid-cols-5" id="nav-mobile"></div>
+</nav>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
